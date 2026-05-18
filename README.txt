@@ -1,1 +1,1 @@
-install and enjoy
+The project is present in RELEASES feild 
